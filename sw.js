@@ -1,10 +1,10 @@
 // Offline helper: saves the app's own files on the phone so it opens with no internet.
 // It never sends or receives the user's data.
-const CACHE = 'inventory-3.1';
+const CACHE = 'inventory-3.3';
 const FILES = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, {cache: 'reload'})))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {
