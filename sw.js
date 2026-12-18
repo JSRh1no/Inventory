@@ -3,7 +3,7 @@
 // Core files and the small folder thumbnails are saved at install. A full background is downloaded
 // the first time it's picked or previewed, then kept, so it works offline after that.
 // Full-size wallpaper copies (full-*.jpg) are never stored in the app.
-const CACHE = 'inventory-4.5.1';
+const CACHE = 'inventory-4.5.2';
 const BG_CACHE = 'inventory-backgrounds';
 const FILES = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'bg-brass.jpg', 'thumb-556.jpg', 'thumb-9mm.jpg', 'thumb-ardennes.jpg', 'thumb-b17.jpg', 'thumb-barn.jpg', 'thumb-brass.jpg', 'thumb-cowboy.jpg', 'thumb-dday.jpg', 'thumb-downtown.jpg', 'thumb-fire.jpg', 'thumb-flagtower.jpg', 'thumb-goldtower.jpg', 'thumb-lotsky.jpg', 'thumb-p51.jpg', 'thumb-pearl.jpg', 'thumb-revolution.jpg', 'thumb-river.jpg', 'thumb-ruins.jpg', 'thumb-sky.jpg', 'thumb-towerglow.jpg', 'thumb-vietnam.jpg'];
 
