@@ -1,6 +1,6 @@
 {
-  "name": "Freedom Seed Logbook",
-  "short_name": "Freedom Seed",
+  "name": "Freedom Seeds Logbook",
+  "short_name": "Freedom Seeds",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
