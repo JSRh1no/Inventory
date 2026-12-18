@@ -1,13 +1,21 @@
 {
-  "name": "Inventory",
-  "short_name": "Inventory",
+  "name": "Freedom Seed Logbook",
+  "short_name": "Freedom Seed",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#121411",
   "theme_color": "#121411",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
   ]
 }
